@@ -284,3 +284,9 @@ a[href*="wa.me"]:hover{
 a[href*="wa.me"]:hover svg{
     color: #128C7E;
 }
+/* Hero photo */
+.hero-photo{display:block;width:min(100%,320px);height:360px;object-fit:cover;object-position:top;margin:0 0 0 auto;border-radius:18px;border:6px solid #fff;box-shadow:0 24px 50px rgba(15,23,41,.14);}
+.hero-photo + .code-window{position:relative;margin:-64px 40px 0 0;}
+@media(max-width:900px){.hero-photo{margin:0 auto;}.hero-photo + .code-window{margin:-40px 0 0;}}
+/* Code indentation */
+#codeBody{white-space:pre-wrap;}
